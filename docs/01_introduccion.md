@@ -15,7 +15,23 @@ La aplicación de horarios rígidos, la excesiva importancia concedida a la pres
 ## 1.4. Objetivos
 
 ### Objetivo general
-
+Si bien no es posible solucionar un problema social y estructural exclusivamente con la tecnología, está misma puede dar las herramientas para aliviar o incluso permitir esa solución. Por lo tanto el objetivo general será desarrollar una plataforma de organización laboral que permita mejorar la productividad y la coordinación empresarial mediante un modelo inclusivo y adaptable a las diferentes capacidades, necesidades y formas de trabajar de los empleados, buscando un equilibrio entre los objetivos de la empresa y el bienestar de sus trabajadores.
 ### Objetivos específicos
-
+Este proyecto cuenta con 7 principios fundamentales: Inclusión universal, Autonomía, Responsabilidad, Transparencia, Bienestar, Eficiencia y Viabilidad Empresarial. Y con el fin de estos principios se establecen los siguientes objetivos específicos con el fin de evitar que el proyecto se vuelva abstracto:
+- Facilitar la organización y distribución de tareas y responsabilidades.
+- Permitir un seguimiento de los objetivos y resultados laborales.
+- Favorecer modelos de trabajo flexibles que tengan en cuenta las características y necesidades de cada puesto.
+- Facilitar la adaptación de las condiciones y herramientas de trabajo a las diferentes capacidades de los empleados.
+- Mejorar la comunicación y coordinación entre trabajadores y responsables.
+- Promover la autonomía y la responsabilidad individual de los trabajadores.
+- Favorecer la conciliación personal y laboral y el respeto de los tiempos de descanso.
+- Proporcionar a la empresa información que facilite la toma de decisiones y la organización de recursos.
 ## 1.5. Interesados
+| Interesado | Relación con el proyecto | Necesidad principal |
+|---|---|---|
+|Trabajadores | Usuarios principales de la plataforma. | Organizar sus tareas y disponer de condiciones de trabajo adecuadas. |
+| Personas con discapacidad o neurodivergentes | Usuarios que pueden beneficiarse de las opciones de adaptación e inclusión | Disponer de herramientas y condiciones que tengan en cuenta sus necesidades individuales. |
+| Responsables de departamentos | Encargados de coordinar equipos y distribuir responsabilidades. | Organizar el trabajo y realizar un seguimiento de los objetivos. |
+| Dirección empresarial | Responsable de establecer los objetivos generales de la organización. | Mejorar la eficiencia y gestionar adecuadamente los recursos empresariales. |
+| Departamento de recursos humanos | Participa en la gestión de trabajadores y condiciones laborales. | Facilitar la gestión de horarios, permisos y adaptaciones laborales. |
+| Administradores de la plataforma | Encargados de mantener y gestionar el sistema informático. | Garantizar el correcto funcionamiento, mantenimiento y seguridad de la plataforma. |
