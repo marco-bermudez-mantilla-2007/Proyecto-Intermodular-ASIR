@@ -36,6 +36,6 @@ Este proyecto cuenta con 7 principios fundamentales: Inclusión universal, Auton
 | Departamento de recursos humanos | Participa en la gestión de trabajadores y condiciones laborales. | Facilitar la gestión de horarios, permisos y adaptaciones laborales. |
 | Administradores de la plataforma | Encargados de mantener y gestionar el sistema informático. | Garantizar el correcto funcionamiento, mantenimiento y seguridad de la plataforma. |
 
-## 1.6. Alcance inicial
+## Prueba de interpretación Markdown
 
 El proyecto se centrará inicialmente en el diseño de una plataforma digital para mejorar la organización laboral, la coordinación de tareas y la adaptación de las condiciones de trabajo a las necesidades de los empleados.
